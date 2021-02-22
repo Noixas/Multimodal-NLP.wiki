@@ -9,7 +9,16 @@ Your directory should like like this:
     - gender_race_predictions.py
 ```
 
-2. Go to the `data` folder of the `Multimodal-NLP` repository and execute the following command:
+2. Go to the `data` folder of the `Multimodal-NLP` repository and execute the following command for each data split:
+- train
+```
+python gender_race_predictions.py --filepath <absolute\path\to>\Multimodal-NLP\dataset\train.jsonl --feature_dir <absolute\path\to>\Multimodal-NLP\dataset\own_features
+```
+- dev (seen)
 ```
 python gender_race_predictions.py --filepath <absolute\path\to>\Multimodal-NLP\dataset\dev_seen.jsonl --feature_dir <absolute\path\to>\Multimodal-NLP\dataset\own_features
+```
+- test (seen)
+```
+python gender_race_predictions.py --filepath <absolute\path\to>\Multimodal-NLP\dataset\test_seen.jsonl --feature_dir <absolute\path\to>\Multimodal-NLP\dataset\own_features
 ```
