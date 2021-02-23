@@ -33,5 +33,5 @@ python data/add_img_id_to_gender_race_probs.py --filepath <absolute\path\to>\Mul
 ```
 - test (seen)
 ```
-python data/add_img_id_to_gender_race_probs.py --filepath <absolute\path\to>/Multimodal-NLP/dataset/test_seen.jsonl"
-```
+python data/add_img_id_to_gender_race_probs.py --filepath <absolute\path\to>/Multimodal-NLP/dataset/test_seen.jsonl
+``
