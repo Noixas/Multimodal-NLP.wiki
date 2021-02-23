@@ -1,5 +1,5 @@
 # Create files with gender and ethnicity predictions for train, dev and test set
-1. Pull this repository: https://github.com/blazejdolicki/deepface It is primarly based on the `deepface` library, but contains some additional code to customize it for our needs. This repo should be in the same folder as the `Multimodal-NLP` repo.
+1. Pull this repository: https://github.com/blazejdolicki/deepface It is primarly based on the `deepface` library, but contains some additional code to customize it for our needs. This repo should be in the same folder as the `Multimodal-NLP` repo. You might need to install the `requirements.txt` of the Deepface repository and update TensorFlow to 2.x.x.
 Your directory should like like this:
 ```
 > deepface
