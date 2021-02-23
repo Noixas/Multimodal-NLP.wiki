@@ -22,3 +22,16 @@ python gender_race_predictions.py --filepath <absolute\path\to>\Multimodal-NLP\d
 ```
 python gender_race_predictions.py --filepath <absolute\path\to>\Multimodal-NLP\dataset\test_seen.jsonl --feature_dir <absolute\path\to>\Multimodal-NLP\dataset\own_features
 ```
+3. Unfortunately, the script above creates arrays of predictions and later on we realized that we need dictionaries mapping image ids to their probabilities instead. Since the above code takes several hours to run for the train set, instead of modifying it and rerunning, we created an additional script that solves the problem and runs in milliseconds. Go back to the `Multimodal-NLP` folder and run the following commands.
+- train
+```
+python data/add_img_id_to_gender_race_probs.py --filepath <absolute\path\to>\Multimodal-NLP\dataset\train.jsonl
+```
+- dev (seen)
+```
+python data/add_img_id_to_gender_race_probs.py --filepath <absolute\path\to>\Multimodal-NLP\dataset\dev_seen.jsonl
+```
+- test (seen)
+```
+python data/add_img_id_to_gender_race_probs.py --filepath <absolute\path\to>/Multimodal-NLP/dataset/test_seen.jsonl"
+```
